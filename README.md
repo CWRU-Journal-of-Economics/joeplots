@@ -62,17 +62,18 @@ save_joe(
 5. JoE color palette functions
 6. Standardized export dimensions and resolution, depending on use case (web, print, or social)
 
-### Editorial guidelines authors must follow
+### Editorial guidelines
 
 1. Write titles in sentence case: capitalize the first word and proper nouns
    only.
 2. Use a subtitle only when it adds necessary context.
-3. Use JoE colors only. Do not introduce a new hex color without editorial
+3. Don't put figure numbers anywhere on the chart
+4. Use JoE colors only. Do not introduce a new hex color without editorial
    approval.
-4. Prefer one emphasis color and neutral gray for context.
-5. Add a source to every published chart. Add a note only when readers need
+5. Prefer one emphasis color and neutral gray for context.
+6. Add a source to every published chart. Add a note only when readers need
     a definition, caveat, or methodological detail.
-6. Do not use color as the only way to communicate an important distinction;
+7. Do not use color as the only way to communicate an important distinction;
     use labels, ordering, or annotations too.
 
 ## Theme
